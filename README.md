@@ -89,7 +89,28 @@ Take your time you are not limited by time
     <li>P like Picross made by myself (5X5)</li>
 </ol>
 
+## Quick Start
 
+### From source
+
+The first way to use my project is to clone the repo and launch it with :
+
+```bash
+git clone https://github.com/C3A5M7/Picross-py.git
+cd Picross-py
+```
+
+then install turtle and keyboard:
+
+```bash
+pip install turtle keyboard
+```
+
+then you can just launch the program with:
+
+```bash
+sudo python3 Picross-gamr-in-py.py
+```
 
 ## AI use
 
