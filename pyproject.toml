@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "picross-python"
+version = "1.0.0"
+description = "A short description of what picross-python does"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "keyboard",
+]
+
+[project.scripts]
+picross-python = "picross_python.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/picross_python"]

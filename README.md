@@ -1,4 +1,7 @@
-<h1 align="center">Picross python</h1>
+<p align="center">
+    <img src="assets/logo.jpg" height="128px" />
+    <h1 align="center">Picross python</h1>
+</p>
 
 <p align="center">
     <img src="https://img.shields.io/badge/Python-%233670A0.svg?logo=python&logoColor=ffdd54" />
@@ -109,7 +112,7 @@ pip install turtle keyboard
 then you can just launch the program with:
 
 ```bash
-sudo python3 Picross-gamr-in-py.py
+sudo python3 Picross-game-in-py.py
 ```
 
 ## AI use
