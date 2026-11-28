@@ -1,20 +1,24 @@
-# Picross python
+<h1 align="center">Picross python</h1>
 
-
+<p align="center">
+    <img src="https://img.shields.io/badge/Python-%233670A0.svg?logo=python&logoColor=ffdd54" />
+    <img src="https://img.shields.io/badge/Linux-FCC000?logo=linux&logoColor=black" />
+    <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0" />
+    <img src="https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white" />
+    <img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat&logo=open-source-initiative&logoColor=white" />
+    <img src="https://hackatime-badge.hackclub.com/
+U0BJM7Z8MRT/Picross-Python" />
+    <br />
+    A Picross made in Python with Turtle 
+</p>
 
 Picross From Mario's Picross On Game Boy and various picross S games from nintendo switch
 
 
->[!NOTE]
+>[!WARNING]
 >For MacOs must be run as admin with Sudo and accessibility 
 
 
-
-
-
-> [!NOTE] 
->  Ported Picross are the only thing made with help of Ai in this code because porting 7 (2 to 8) picross by hand from 5x5 to 15x15
-would take so much time and be boring .
 
 >[!NOTE]
 >   Some Picross like 2,7,8 are large (15x15) and can be quite 
@@ -22,7 +26,8 @@ would take so much time and be boring .
 
 ## Base of game
 
-### - Controls
+### Controls
+
 This is a Picross game so you need to know the basics of Picross:
 
 You can :
@@ -63,30 +68,37 @@ Take your time you are not limited by time
 
 
 ## Features
+
 - Teleport cursor when on the side to get to the other side
 - Blocks and Diamonds
 - Various Picross from 5x5 to 15x15
 - Main menu
+- Selection Menu after finishing a Picross
 
 ## Included Picross
+
 <ol>
-<li>Castle from Picross S (5X5)</li>
-<li>Game Boy from Mario's Picross (15X15)</li>
-<li>Snail from Mario's Picross (10x10)</li>
-<li>Glove from Mario's Picross (10x10)</li>
-<li>Star from Mario's Picross (10x10)</li>
-<li>Spike from Mario's Picross (10x10)</li>
-<li>Burger from Mario's Picross (15X15)</li>
-<li>Phone from Mario's Picross (15X15)</li>
-<li>P like Picross made by myself (5X5)</li>
+    <li>Castle from Picross S (5X5)</li>
+    <li>Game Boy from Mario's Picross (15X15)</li>
+    <li>Snail from Mario's Picross (10x10)</li>
+    <li>Glove from Mario's Picross (10x10)</li>
+    <li>Star from Mario's Picross (10x10)</li>
+    <li>Spike from Mario's Picross (10x10)</li>
+    <li>Burger from Mario's Picross (15X15)</li>
+    <li>Phone from Mario's Picross (15X15)</li>
+    <li>P like Picross made by myself (5X5)</li>
 </ol>
 
 
 
 ## AI use
+
 - As mention above AI was used to help me port picross into list because it would take a lot of time (i still made the plan of list but the value are from the AI and tested after to see if everything was correct)
 
 - No other part of the code was made by or assisted by AI
 
 - only 2,3,4,5,6,7,8 are ported by AI 1 and 9 are by me
 
+## License
+
+This project use the [MIT License](./LICENSE), and deserve credit if used in any kind
