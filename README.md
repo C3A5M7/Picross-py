@@ -94,6 +94,20 @@ Take your time you are not limited by time
 
 ## Quick Start
 
+### With pip
+
+You can download the project with:
+
+```bash
+pip install picross-python
+```
+
+and then launch it with:
+
+```bash
+sudo picross-python
+```
+
 ### From source
 
 The first way to use my project is to clone the repo and launch it with :
